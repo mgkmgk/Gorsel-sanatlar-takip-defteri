@@ -2,6 +2,14 @@
 
 Görsel Sanatlar ve Resim Öğretmenleri için özel olarak tasarlanmış, **%100 çevrimdışı (offline-first)**, KVKK uyumlu, modern ve pratik bir Android uygulaması.
 
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.0.0-amber?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mgkmgk/Gorsel-sanatlar-takip-defteri/releases/download/v1.0.0/SanatDefterim-v1.0.0.apk)
+[![Release](https://img.shields.io/github/v/release/mgkmgk/Gorsel-sanatlar-takip-defteri?style=for-the-badge&color=green)](https://github.com/mgkmgk/Gorsel-sanatlar-takip-defteri/releases/latest)
+
+> 📱 **Doğrudan Yükleme:** Android cihazınızda test etmek için [v1.0.0 Kararlı APK İndir](https://github.com/mgkmgk/Gorsel-sanatlar-takip-defteri/releases/download/v1.0.0/SanatDefterim-v1.0.0.apk) bağlantısını kullanabilirsiniz.
+
+---
+
+
 ---
 
 ## 🌟 Öne Çıkan Özellikler
