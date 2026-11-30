@@ -102,7 +102,7 @@ fun ClassListScreen(
                         Spacer(Modifier.width(10.dp))
                         Column {
                             Text("Görsel Sanatlar", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
-                            Text("Öğretmen: Fatma KIRLI", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
+                            Text("Görsel Sanatlar & Resim Dersi", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
                         }
                     }
                 },

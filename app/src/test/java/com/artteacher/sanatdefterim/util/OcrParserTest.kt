@@ -43,7 +43,7 @@ class OcrParserTest {
             
             Toplam Öğrenci Sayısı: 22 Başarılı Öğrenci Sayısı: 0 Başarı Oranı: % 0 Ortalamalar:
             
-            FATMA KIRLI
+            AYŞE YILMAZ
             DERS ÖĞRETMENİ
             
             LEVENT AKMAN
@@ -68,7 +68,7 @@ class OcrParserTest {
 
         // Öğretmen ve müdürlerin eklenmediğini doğrula
         val names = parsed.map { it.fullName.uppercase() }
-        assertFalse(names.any { it.contains("FATMA") || it.contains("KIRLI") })
+        assertFalse(names.any { it.contains("AYŞE") || it.contains("YILMAZ") })
         assertFalse(names.any { it.contains("LEVENT") || it.contains("AKMAN") })
         assertFalse(names.any { it.contains("ALTUNHAN") })
         assertFalse(names.any { it.contains("ÖĞRETMEN") || it.contains("MÜDÜR") })
@@ -90,7 +90,7 @@ class OcrParserTest {
             MELİSA ECE GÜLTEN
             ALİ ÖMER ZAMAN
             
-            FATMA KIRLI DERS ÖĞRETMENİ
+            AYŞE YILMAZ DERS ÖĞRETMENİ
         """.trimIndent()
 
         val parsed = OcrParser.parseClassList(separatedText)

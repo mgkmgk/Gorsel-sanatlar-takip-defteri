@@ -14,7 +14,7 @@ object OcrParser {
 
     private val EXCLUDED_KEYWORDS = listOf(
         "ÖĞRETMEN", "OGRETMEN", "MÜDÜR", "MUDUR", "YARDIMCI", "YARDIMCISI",
-        "İMZA", "IMZA", "FATMA", "LEVENT", "ALTUNHAN",
+        "İMZA", "IMZA", "MÜDÜRÜ", "BAŞÖĞRETMEN",
         "TOPLAM", "BAŞARILI", "BASARILI", "ORTALAMA", "ORTALAMALAR",
         "PUAN", "ÇİZELGE", "ÇİZELGESİ", "CIZELGESI", "DÖNEM", "DONEM",
         "DERS YILI", "ALANI", "DALI", "ŞUBE", "ŞUBESİ", "SUBESI", "DERSİN ADI", "HAFTALIK",

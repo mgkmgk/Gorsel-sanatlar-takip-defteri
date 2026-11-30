@@ -42,7 +42,7 @@ Görsel Sanatlar ve Resim Öğretmenleri için özel olarak tasarlanmış, **%10
 - Telefon ⇄ Tablet arasında veri aktarmak için tek tuşla geri yükleyin.
 
 ### 6. ✨ Sanatsal Açılış & Özel Tasarım
-- **Fatma KIRLI** öğretmen imzalı, akıcı animasyonlu sanatsal intro (açılış ekranı).
+- Akıcı animasyonlu sanatsal intro (açılış ekranı) ve resim atölyesi teması.
 - Özel tasarlanmış palet ve fırça temalı Android uygulama simgesi (App Icon).
 
 ---

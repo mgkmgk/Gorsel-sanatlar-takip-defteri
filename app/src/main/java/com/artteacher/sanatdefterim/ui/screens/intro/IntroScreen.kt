@@ -214,7 +214,7 @@ fun IntroScreen(
 
                         Column {
                             Text(
-                                text = "DERS ÖĞRETMENİ",
+                                text = "PORTFOLYO & TAKİP DEFTERİ",
                                 fontSize = 11.sp,
                                 fontWeight = FontWeight.Bold,
                                 color = Color(0xFFFBD38D),
@@ -222,7 +222,7 @@ fun IntroScreen(
                             )
                             Spacer(Modifier.height(2.dp))
                             Text(
-                                text = "Fatma KIRLI",
+                                text = "Görsel Sanatlar",
                                 fontSize = 22.sp,
                                 fontWeight = FontWeight.Bold,
                                 color = Color.White,
